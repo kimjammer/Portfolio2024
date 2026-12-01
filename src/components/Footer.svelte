@@ -73,7 +73,7 @@
 		<a href="https://ring.purduehackers.com" aria-label="Purdue Hackers Webring">
 			<img height="30px" src="/images/purduehackers.svg" alt="Purdue Hackers Logo"/>
 		</a>
-		<a href="https://ring.purduehackers.com/next?host=kimjammer.com">
+		<a href="https://ring.purduehackers.com/next">
 			→
 		</a>
 	</div>
