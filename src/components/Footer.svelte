@@ -67,7 +67,7 @@
 	<div class="webring inter-plain"
 		 style="--primary-color: {$primaryColor}"
 	>
-		<a href="https://ring.purduehackers.com/previous?host=kimjammer.com">
+		<a href="https://ring.purduehackers.com/previous">
 			←
 		</a>
 		<a href="https://ring.purduehackers.com" aria-label="Purdue Hackers Webring">
